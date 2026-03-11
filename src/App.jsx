@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom'
-import { BookOpen, Target, Wrench, Briefcase, Library, Menu, X } from 'lucide-react'
+import { BookOpen, Target, Wrench, Briefcase, Library, Menu, X, Link2 } from 'lucide-react'
 import './App.css'
 
 // 页面组件
@@ -9,6 +9,7 @@ import Skills from './pages/Skills'
 import Tools from './pages/Tools'
 import Cases from './pages/Cases'
 import Resources from './pages/Resources'
+import LangChainGuide from './pages/LangChainGuide'
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -18,6 +19,7 @@ function App() {
     { path: '/skills', icon: BookOpen, label: '技能清单' },
     { path: '/tools', icon: Wrench, label: '工具推荐' },
     { path: '/cases', icon: Briefcase, label: '案例分析' },
+    { path: '/langchain', icon: Link2, label: 'LangChain' },
     { path: '/resources', icon: Library, label: '资源导航' }
   ]
 
@@ -52,6 +54,7 @@ function App() {
             <Route path="/skills" element={<Skills />} />
             <Route path="/tools" element={<Tools />} />
             <Route path="/cases" element={<Cases />} />
+            <Route path="/langchain" element={<LangChainGuide />} />
             <Route path="/resources" element={<Resources />} />
           </Routes>
         </main>
